@@ -542,7 +542,7 @@ button.section3-button {
   padding: 15px;
   border-radius: 32px;
   font-weight: bold;
-  border: none;
+  border: 2px solid #7f22fe;
 }
 button:hover.section3-button {
   background-color: transparent;
@@ -649,7 +649,7 @@ button:hover.section4-button {
   border-radius: 32px;
   background-color: #7f22fe;
   color: white;
-  border: none;
+  border: 2px solid #7f22fe;
 }
 #section4 .button-class2 {
   text-align: center;
